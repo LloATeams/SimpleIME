@@ -1,0 +1,9 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\IME\GeoGwoIME]
+"GEM"=dword:00000001
+"Autostart"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\IME\GeoGwoIME\Config]
+"EXE Path"="C:\Users\Administrator\Desktop\SimpleIME\bin\Release\net8.0-windows\GeoGwoIME.exe"
+"IME Name"="GeoGwo"
